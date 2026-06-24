@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C++ Lessons - Code Academia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Code Academia</div>
+      <ul class="nav-menu">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li><a href="/lessons" class="nav-link active">Lessons</a></li>
+        <li><a href="/quiz" class="nav-link">Quizzes</a></li>
+        <li><a href="/dashboard" class="nav-link">Dashboard</a></li>
+        <li><button class="btn-logout" onclick="logout()">Logout</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="lessons-container">
+    <div class="lessons-sidebar">
+      <h2>Lessons</h2>
+      <div id="lessonsList" class="lessons-list"></div>
+    </div>
+
+    <div class="lesson-content">
+      <div id="lessonDetail" class="lesson-detail">
+        <p>Select a lesson to begin learning</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2024 Code Academia. All rights reserved.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/lessons.js"></script>
+</body>
+</html>
